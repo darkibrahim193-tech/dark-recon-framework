@@ -1,0 +1,8 @@
+# DARK-RECON-FRAMEWORK configuration
+# Copy this file to config.yaml and edit. Environment variables named
+# DARKRECON_<KEY> (for example DARKRECON_TIMEOUT) override these values.
+# Never put API keys or secrets in this file.
+timeout: 10
+threads: 50
+output_dir: output
+user_agent: DARK-RECON-FRAMEWORK/4.0.6 (authorized testing)
